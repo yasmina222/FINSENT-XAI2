@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "validation_date": "2025-08-07T23:33:30.416252",
+    "total_articles": 2,
+    "avg_uk_relevance": 0.6666666666666666,
+    "avg_finance_relevance": 0.2,
+    "sources": [
+      "Financial Times"
+    ]
+  },
+  "articles": [
+    {
+      "title": "FTSE UK indices to include shares priced in foreign currencies",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4taEFuRGhTYmdTYjVDNlQzcVpBbmdUaWJRWFFrT2xXUVN0OVJkclA4dmRfeXBsaXh5Z0szc2IxMVI0Z1JtOEVMS1dIY3dyNUtjRGZRVGQxVENKYUVoVkVRenl6T25JQ2dxMjdYcnNXMWU?oc=5",
+      "source": "Financial Times",
+      "scraped_at": "2025-08-07T23:33:26.341399",
+      "category": "uk_finance",
+      "uk_relevance_score": 0.6666666666666666,
+      "finance_relevance_score": 0.2
+    },
+    {
+      "title": "FTSE 100 extends slide as fears over UK economy grow",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40amRucVNLeDdpLWpxRXYwUWhrZVhlTGhJOGR6SXYtTEZmV2Z4d1pFaTFVNVpHZElCY1p0cTdKcWJ3S3NCWDYwY0xJanJ1aGMxeXdKTDhGTmZmSy1lYTBnUUktbnlaVVR5V2FpWGhyVEQ?oc=5",
+      "source": "Financial Times",
+      "scraped_at": "2025-08-07T23:33:26.341426",
+      "category": "uk_finance",
+      "uk_relevance_score": 0.6666666666666666,
+      "finance_relevance_score": 0.2
+    }
+  ]
+}

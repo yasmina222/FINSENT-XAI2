@@ -1,0 +1,2239 @@
+{
+  "num_texts": 50,
+  "average_processing_time": {
+    "attention": 0.036172127723693846,
+    "lime": 45.80845182418823
+  },
+  "average_correlation": 0.04356122415282224,
+  "faithfulness_scores": {
+    "attention": 0.1,
+    "lime": 0.4
+  },
+  "stability_scores": {
+    "attention": 1.0,
+    "lime": 0.9942221494297552
+  },
+  "instance_comparisons": [
+    {
+      "text": "Barclays reports record profits of \u00a32.3bn as mortgage lending surges",
+      "attention": {
+        "importance": {
+          "barclay": 0.09431099060967311,
+          "reports": 0.07114862597116542,
+          "record": 0.09668361174821728,
+          "profits": 0.08614978759846358,
+          "of": 0.07918945053969502,
+          "\u00a32": 0.08339826074349395,
+          ".": 0.0612567345407706,
+          "3": 0.08070285808947499,
+          "as": 0.09643807155398365,
+          "mortgage": 0.08750881268669215,
+          "lending": 0.0872688601615435,
+          "surge": 0.07594393575682659
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "surges": 0.3324213759016315,
+          "profits": 0.21638747494871208,
+          "as": 0.21158219264750308,
+          "record": 0.1772990808215762,
+          "3bn": 0.12322261805148102,
+          "of": 0.10820300824591898,
+          ".": 0.07037356720290334,
+          "\u00a3": 0.048802522885093916,
+          "lending": 0.039447322776695264,
+          "2": 0.03396992946510329
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.21572072056820327,
+        "attention_lime_spearman": -0.06845343644242784,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.05876612663269043,
+        "lime": 35.557777881622314
+      },
+      "consensus_features": [
+        "record",
+        "as"
+      ]
+    },
+    {
+      "text": "FTSE 100 plunges 3.2% amid fears of UK recession",
+      "attention": {
+        "importance": {
+          "ft": 0.07591446577380064,
+          "100": 0.0766376809891302,
+          "plunge": 0.08771269400878436,
+          "3": 0.07554852476100374,
+          ".": 0.05335477896253244,
+          "2": 0.08520483508923753,
+          "%": 0.07487339428820626,
+          "amid": 0.10151915055796587,
+          "fears": 0.07651622405380303,
+          "of": 0.08301868514006357,
+          "uk": 0.08698122147752424,
+          "recession": 0.12271834489794822
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "plunges": 0.2924326324881593,
+          "amid": 0.19423803792714414,
+          "fears": 0.19204244744728302,
+          ".": 0.15831841937821148,
+          "recession": 0.13677054839698588,
+          "of": 0.12467922698941725,
+          "%": 0.1236293409666478,
+          "ftse": 0.1160720271392309,
+          "uk": 0.10013661959823807,
+          "3": 0.0527590117326199
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.3718147080934136,
+        "attention_lime_spearman": -0.16018600285779555,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.026540040969848633,
+        "lime": 34.86406207084656
+      },
+      "consensus_features": [
+        "amid",
+        "recession"
+      ]
+    },
+    {
+      "text": "Bank of England holds interest rates steady at 5.25%",
+      "attention": {
+        "importance": {
+          "bank": 0.07476812687240172,
+          "of": 0.07175167240332701,
+          "england": 0.08485646642327732,
+          "holds": 0.0796283992683728,
+          "interest": 0.07917686574634512,
+          "rates": 0.08484415155215469,
+          "steady": 0.08700959328140556,
+          "at": 0.09013421606056952,
+          "5": 0.07952111297690355,
+          ".": 0.05309650581564757,
+          "25": 0.07355390931645929,
+          "%": 0.14165898028313578
+        }
+      },
+      "lime": {
+        "prediction": "neutral",
+        "importance": {
+          "steady": 0.062290041938381537,
+          "interest": 0.03036580449786288,
+          "bank": 0.013444249180960715,
+          "%": 0.01146799525547226,
+          "england": 0.011159938991512686,
+          "rates": 0.010730509661933068,
+          "of": 0.010425900959088387,
+          "at": 0.009017394231772571,
+          "5": 0.008706759108203939,
+          "holds": 0.007249110891346286
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.14834572535826393,
+        "attention_lime_spearman": 0.4343264103697747,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.038604021072387695,
+        "lime": 47.96905303001404
+      },
+      "consensus_features": [
+        "%",
+        "steady",
+        "england"
+      ]
+    },
+    {
+      "text": "Tesco shares jump 8% after beating quarterly earnings expectations",
+      "attention": {
+        "importance": {
+          "te": 0.08453013362941768,
+          "shares": 0.08939800120432115,
+          "jump": 0.08541615088548843,
+          "8": 0.0837331331540763,
+          "%": 0.08337837452639987,
+          "after": 0.09628987492532778,
+          "beating": 0.10017703423431361,
+          "quarterly": 0.09379315387909015,
+          "earnings": 0.09795348268144492,
+          "expectations": 0.18533066088011996
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "beating": 0.35064722660652947,
+          "%": 0.1946192433933612,
+          "after": 0.1854865612238916,
+          "jump": 0.17355944620693886,
+          "shares": 0.1207835401295222,
+          "8": 0.10445936523544064,
+          "expectations": 0.09818678601131044,
+          "quarterly": 0.09603997591329087,
+          "earnings": 0.08291757307591573,
+          "tesco": 0.03426969924669736
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.2003095474225137,
+        "attention_lime_spearman": 0.20000000000000004,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.037175893783569336,
+        "lime": 45.24952292442322
+      },
+      "consensus_features": [
+        "after",
+        "beating"
+      ]
+    },
+    {
+      "text": "Sterling crashes to 10-year low against dollar on Brexit uncertainty",
+      "attention": {
+        "importance": {
+          "sterling": 0.084562136339112,
+          "crashes": 0.0999727804319973,
+          "to": 0.08649400196448997,
+          "10": 0.06726212085434777,
+          "-": 0.07696652157646629,
+          "year": 0.06759687974167944,
+          "low": 0.07636723874690686,
+          "against": 0.07777363058497225,
+          "dollar": 0.07597458006356995,
+          "on": 0.09304306573691447,
+          "br": 0.06596421587674742,
+          "uncertainty": 0.12802282808279636
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "low": 0.4617625230031587,
+          "against": 0.13785165011281006,
+          "sterling": 0.13304587098150478,
+          "brexit": 0.10844663569481486,
+          "-": 0.0951821237851905,
+          "on": 0.09479986905578076,
+          "year": 0.06465395651404653,
+          "dollar": 0.06364924376928062,
+          "to": 0.06002410958735587,
+          "crashes": 0.05602797616005855
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.11620269988586687,
+        "attention_lime_spearman": -0.060774408212081285,
+        "top5_overlap": 0.2
+      },
+      "timings": {
+        "attention": 0.03573131561279297,
+        "lime": 47.45683479309082
+      },
+      "consensus_features": [
+        "sterling"
+      ]
+    },
+    {
+      "text": "HSBC announces \u00a31.5bn share buyback programme for UK investors",
+      "attention": {
+        "importance": {
+          "hs": 0.07438094848057347,
+          "announces": 0.09803339656428879,
+          "\u00a31": 0.09296756893953273,
+          ".": 0.05330521269080194,
+          "5": 0.09615257119395468,
+          "share": 0.10965365372291826,
+          "buy": 0.06594488877295472,
+          "programme": 0.07325132743901819,
+          "for": 0.08283150114374985,
+          "uk": 0.09894104154670222,
+          "investors": 0.15453788950550512
+        }
+      },
+      "lime": {
+        "prediction": "neutral",
+        "importance": {
+          "for": 0.12033933318232773,
+          "buyback": 0.08152200480868893,
+          "5bn": 0.07518037713475283,
+          "\u00a3": 0.07392771979531527,
+          "uk": 0.05788817902976683,
+          "1": 0.05582209750183793,
+          ".": 0.05400214073953503,
+          "announces": 0.05242182607264097,
+          "hsbc": 0.04656490711423892,
+          "programme": 0.04494521295252409
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.5250847101036112,
+        "attention_lime_spearman": -0.5119112120571625,
+        "top5_overlap": 0.2
+      },
+      "timings": {
+        "attention": 0.03508305549621582,
+        "lime": 50.136066913604736
+      },
+      "consensus_features": [
+        "uk"
+      ]
+    },
+    {
+      "text": "Lloyds Banking Group profits fall 28% on bad debt provisions",
+      "attention": {
+        "importance": {
+          "lloyd": 0.09014853082937492,
+          "banking": 0.07030467202879268,
+          "group": 0.087735662452727,
+          "profits": 0.08574993449377963,
+          "fall": 0.09598832989294792,
+          "28": 0.07180374760192249,
+          "%": 0.09068631189280331,
+          "on": 0.09898875173183921,
+          "bad": 0.093832625105406,
+          "debt": 0.08335485311529403,
+          "provisions": 0.13140658085511292
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "fall": 0.3794344501446962,
+          "bad": 0.247196631709294,
+          "%": 0.12295876554879218,
+          "profits": 0.12073854065463749,
+          "debt": 0.11227842878039591,
+          "28": 0.08350170006448142,
+          "on": 0.06914870040396166,
+          "banking": 0.06299117488726193,
+          "provisions": 0.061465690722354444,
+          "group": 0.05234291307240848
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.0661747564319761,
+        "attention_lime_spearman": 0.1272727272727273,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.03472018241882324,
+        "lime": 46.62734079360962
+      },
+      "consensus_features": [
+        "%",
+        "fall",
+        "bad"
+      ]
+    },
+    {
+      "text": "BP exceeds profit forecasts with \u00a34.8bn quarterly earnings",
+      "attention": {
+        "importance": {
+          "bp": 0.1253141326472798,
+          "exceeds": 0.08713167541490079,
+          "profit": 0.0832942970615438,
+          "forecast": 0.10095862478008111,
+          "with": 0.08548299235009355,
+          "\u00a3": 0.09905609857070648,
+          ".": 0.06976154021182097,
+          "8": 0.10486451655061017,
+          "quarterly": 0.08741016386972908,
+          "earnings": 0.15672595854323398
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "exceeds": 0.4648898765059507,
+          "with": 0.2729891465988602,
+          ".": 0.13381569263444024,
+          "8bn": 0.10336573424708265,
+          "forecasts": 0.09189313082281525,
+          "bp": 0.08869937587785266,
+          "\u00a3": 0.06792819675354152,
+          "profit": 0.0321597605608085,
+          "4": 0.03167372470035617,
+          "quarterly": 0.027409045827890242
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.06498833767986573,
+        "attention_lime_spearman": -0.5166666666666667,
+        "top5_overlap": 0.0
+      },
+      "timings": {
+        "attention": 0.03499412536621094,
+        "lime": 49.5389199256897
+      },
+      "consensus_features": []
+    },
+    {
+      "text": "London Stock Exchange reports steady trading volumes in Q3",
+      "attention": {
+        "importance": {
+          "london": 0.12081848605928053,
+          "stock": 0.096584008555615,
+          "exchange": 0.10574604937698562,
+          "reports": 0.0944504880680938,
+          "steady": 0.11405374186092405,
+          "trading": 0.10233524579355262,
+          "volumes": 0.11777557148406816,
+          "in": 0.11367414487633118,
+          "q": 0.13456226392514917
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "steady": 0.4430061695517857,
+          "volumes": 0.24465201757545718,
+          "trading": 0.207551288131204,
+          "in": 0.1565509928784977,
+          "reports": 0.14669977493735725,
+          "q3": 0.11326738426995671,
+          "london": 0.019628401740847515,
+          "exchange": 0.011808273494697671,
+          "stock": 0.00738148929393177
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.03230112496997133,
+        "attention_lime_spearman": -0.0303030303030303,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.03207802772521973,
+        "lime": 41.598658084869385
+      },
+      "consensus_features": [
+        "in",
+        "volumes",
+        "steady"
+      ]
+    },
+    {
+      "text": "NatWest warns of challenging year ahead as profits decline 15%",
+      "attention": {
+        "importance": {
+          "nat": 0.08308099986685903,
+          "warns": 0.06953366836869039,
+          "of": 0.08125445208135679,
+          "challenging": 0.0795376536973929,
+          "year": 0.0768219520158574,
+          "ahead": 0.08199033526976121,
+          "as": 0.11597715731865818,
+          "profits": 0.08364462465135623,
+          "decline": 0.08759395414470413,
+          "15": 0.07773772025692618,
+          "%": 0.1628274823284377
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "decline": 0.45440098888011793,
+          "profits": 0.1903112520957727,
+          "warns": 0.18389808442495212,
+          "challenging": 0.14912498153277667,
+          "year": 0.11596395324974303,
+          "ahead": 0.10075189086244035,
+          "%": 0.09395748004758096,
+          "15": 0.08281836015590613,
+          "of": 0.06705138659643421,
+          "natwest": 0.06454493619804953
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.010618653489880581,
+        "attention_lime_spearman": -0.01751316170845866,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.036756038665771484,
+        "lime": 49.29022407531738
+      },
+      "consensus_features": [
+        "decline",
+        "profits"
+      ]
+    },
+    {
+      "text": "AstraZeneca shares soar 12% on successful drug trial results",
+      "attention": {
+        "importance": {
+          "as": 0.11782523286233239,
+          "shares": 0.09223257301912224,
+          "so": 0.07991188280703923,
+          "12": 0.07570123328701679,
+          "%": 0.09218762980712757,
+          "on": 0.09057737797024634,
+          "successful": 0.08559022162387916,
+          "drug": 0.08718995709270966,
+          "trial": 0.08269437699811787,
+          "results": 0.19608951453240886
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "successful": 0.33802299935125646,
+          "soar": 0.2227036523503467,
+          "%": 0.1992447978890661,
+          "trial": 0.1869272615710559,
+          "on": 0.15545248460172992,
+          "drug": 0.1264841204662141,
+          "shares": 0.11700863466784288,
+          "results": 0.10994334041351642,
+          "astrazeneca": 0.06977509386179324,
+          "12": 0.04693449612484846
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.13360599842101986,
+        "attention_lime_spearman": -0.0912280701754386,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.05961775779724121,
+        "lime": 47.44229292869568
+      },
+      "consensus_features": [
+        "%",
+        "on"
+      ]
+    },
+    {
+      "text": "UK inflation drops to 3.1% easing pressure on Bank of England",
+      "attention": {
+        "importance": {
+          "uk": 0.07161155962407773,
+          "inflation": 0.09069982444307015,
+          "drops": 0.0767208805375406,
+          "to": 0.07679346576053817,
+          "3": 0.054984925517701,
+          ".": 0.039398688788440675,
+          "1": 0.05270652836450325,
+          "%": 0.0680105353956366,
+          "easing": 0.08088514605021635,
+          "pressure": 0.06238987607909424,
+          "on": 0.06483324477643454,
+          "bank": 0.07276779261592432,
+          "of": 0.06571605893874193,
+          "england": 0.12248147310808036
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "drops": 0.5629326543755284,
+          "on": 0.08153756987889361,
+          "inflation": 0.07972838869373056,
+          "uk": 0.0638260954614688,
+          ".": 0.06135224845443664,
+          "%": 0.058390095162175755,
+          "pressure": 0.05669902045893138,
+          "bank": 0.052261153241687945,
+          "to": 0.03731156805316814,
+          "3": 0.03232013618315802
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.02903247151106286,
+        "attention_lime_spearman": -0.020001234682224835,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.03493618965148926,
+        "lime": 47.10678505897522
+      },
+      "consensus_features": [
+        "inflation",
+        "drops"
+      ]
+    },
+    {
+      "text": "Rolls-Royce secures \u00a36bn defence contract boosting share price",
+      "attention": {
+        "importance": {
+          "rolls": 0.09611372139921051,
+          "-": 0.09640863794404314,
+          "royce": 0.10629488958896989,
+          "secure": 0.07269469736996617,
+          "\u00a3": 0.08578403883110627,
+          "defence": 0.09237873575118923,
+          "contract": 0.10168138272946983,
+          "boost": 0.09602202217015056,
+          "share": 0.10337275856908924,
+          "price": 0.14924911564680515
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "boosting": 0.43618236716856806,
+          "secures": 0.22345129509365755,
+          "6bn": 0.12518477713178822,
+          "\u00a3": 0.08749583381633522,
+          "contract": 0.08359418081919216,
+          "defence": 0.07061420888038666,
+          "share": 0.06698484983490711,
+          "-": 0.058556214102736245,
+          "royce": 0.05168524512280407,
+          "price": 0.0491925236538244
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.7251938676385496,
+        "attention_lime_spearman": -0.5333333333333332,
+        "top5_overlap": 0.2
+      },
+      "timings": {
+        "attention": 0.03366494178771973,
+        "lime": 47.02914309501648
+      },
+      "consensus_features": [
+        "contract"
+      ]
+    },
+    {
+      "text": "Sainsbury's reports disappointing Christmas sales down 4%",
+      "attention": {
+        "importance": {
+          "sai": 0.06276080094589202,
+          "'": 0.08612054407302946,
+          "s": 0.0874892445236911,
+          "reports": 0.0815139074886008,
+          "disappointing": 0.11376577289755897,
+          "christmas": 0.08090530616079455,
+          "sales": 0.08994995031770132,
+          "down": 0.134990082358108,
+          "4": 0.10894360164192907,
+          "%": 0.15356078959269467
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "down": 0.3990228075887412,
+          "disappointing": 0.22755972985279338,
+          "sales": 0.156584618605359,
+          "reports": 0.11943689181571193,
+          "christmas": 0.11771075418485932,
+          "%": 0.08262655184899896,
+          "4": 0.07257857507374137,
+          "'": 0.04613549106702162,
+          "sainsbury": 0.028572683197719995,
+          "s": 0.024054381153151012
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.5213736981816727,
+        "attention_lime_spearman": 0.5727272727272729,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.03338289260864258,
+        "lime": 44.966392040252686
+      },
+      "consensus_features": [
+        "down",
+        "disappointing",
+        "sales"
+      ]
+    },
+    {
+      "text": "Shell announces record dividend payout to shareholders",
+      "attention": {
+        "importance": {
+          "shell": 0.19655505689067185,
+          "announces": 0.12114218772254388,
+          "record": 0.11204553024291067,
+          "divide": 0.10304966164981053,
+          "pay": 0.09964465750809262,
+          "to": 0.1507505994037991,
+          "shareholders": 0.21681230658217132
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "record": 0.3171989388448913,
+          "dividend": 0.2672587541014442,
+          "payout": 0.22003080108022222,
+          "to": 0.14168561448577738,
+          "announces": 0.10303715897701762,
+          "shell": 0.05172623528857647,
+          "shareholders": 0.008094367021155333
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.5769711938556236,
+        "attention_lime_spearman": -0.26890756302521013,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.03053426742553711,
+        "lime": 37.416587829589844
+      },
+      "consensus_features": [
+        "record",
+        "to",
+        "announces"
+      ]
+    },
+    {
+      "text": "Vodafone UK revenues decline 6% amid fierce competition",
+      "attention": {
+        "importance": {
+          "vo": 0.08462739728713058,
+          "uk": 0.11097355270501122,
+          "revenues": 0.10478974497489658,
+          "decline": 0.1233962637569002,
+          "6": 0.0891135981368366,
+          "%": 0.08659893808275719,
+          "amid": 0.1454045114146958,
+          "fierce": 0.10578682431705527,
+          "competition": 0.14930916932471677
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "decline": 0.5243585459804397,
+          "revenues": 0.24060184713689714,
+          "fierce": 0.1738026902338383,
+          "amid": 0.15827311408208633,
+          "competition": 0.12410079255694931,
+          "%": 0.09466126982807281,
+          "uk": 0.05786595447282417,
+          "vodafone": 0.041659060618584424,
+          "6": 0.030852552591769493
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.39349373303344826,
+        "attention_lime_spearman": 0.6,
+        "top5_overlap": 0.8
+      },
+      "timings": {
+        "attention": 0.03263282775878906,
+        "lime": 45.537211179733276
+      },
+      "consensus_features": [
+        "decline",
+        "amid",
+        "fierce",
+        "competition"
+      ]
+    },
+    {
+      "text": "Standard Chartered profits surge 41% on Asian market growth",
+      "attention": {
+        "importance": {
+          "standard": 0.08856443957782631,
+          "chartered": 0.09005412279947303,
+          "profits": 0.11023829891692144,
+          "surge": 0.1121741551061919,
+          "41": 0.07562033298367385,
+          "%": 0.07891298864394702,
+          "on": 0.08849924867121291,
+          "asian": 0.10382546712334781,
+          "market": 0.0966989821544326,
+          "growth": 0.15541196402297325
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "surge": 0.4534338645944408,
+          "%": 0.31614189712900737,
+          "profits": 0.18579304334791344,
+          "41": 0.13294603249908654,
+          "on": 0.12598728731304595,
+          "growth": 0.10903404327034778,
+          "asian": 0.06660715043595548,
+          "chartered": 0.05227108079723835,
+          "market": 0.04454651611589862,
+          "standard": 0.02928267795478158
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.04849999200421288,
+        "attention_lime_spearman": 0.04242424242424241,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.03254985809326172,
+        "lime": 38.712191104888916
+      },
+      "consensus_features": [
+        "profits",
+        "surge"
+      ]
+    },
+    {
+      "text": "British Airways owner IAG posts \u00a3500m quarterly loss",
+      "attention": {
+        "importance": {
+          "british": 0.1021333644080884,
+          "airways": 0.12861309175161054,
+          "owner": 0.12302422203563942,
+          "ia": 0.09097036178598523,
+          "posts": 0.11735856621810489,
+          "\u00a35": 0.09921304966918026,
+          "quarterly": 0.12291691408952153,
+          "loss": 0.21577043004186963
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "quarterly": 0.4476275979675142,
+          "posts": 0.3165093989294904,
+          "loss": 0.29054704961489497,
+          "\u00a3": 0.1244088454065141,
+          "owner": 0.0718699113236586,
+          "500m": 0.05251708150861761,
+          "airways": 0.033826397182339304,
+          "british": 0.03243022785239432,
+          "iag": 0.032039746523411364
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.43020838413434936,
+        "attention_lime_spearman": 0.4184007547934193,
+        "top5_overlap": 0.8
+      },
+      "timings": {
+        "attention": 0.03317904472351074,
+        "lime": 44.29998016357422
+      },
+      "consensus_features": [
+        "posts",
+        "quarterly",
+        "owner",
+        "loss"
+      ]
+    },
+    {
+      "text": "ARM Holdings valued at \u00a354bn in London IPO",
+      "attention": {
+        "importance": {
+          "arm": 0.18705184795947633,
+          "holdings": 0.12516891501446512,
+          "valued": 0.10057127860123326,
+          "at": 0.10362801107548342,
+          "\u00a35": 0.10668559326225927,
+          "in": 0.11579899280788598,
+          "london": 0.13611924820578605,
+          "ip": 0.12497611307341049
+        }
+      },
+      "lime": {
+        "prediction": "neutral",
+        "importance": {
+          "valued": 0.02799349076603207,
+          "holdings": 0.025310044997622627,
+          "in": 0.013450208839840912,
+          "london": 0.013059658837061209,
+          "54bn": 0.009256200564594393,
+          "\u00a3": 0.008496873396761931,
+          "arm": 0.004038331560603846,
+          "ipo": 0.0014527367455506313,
+          "at": 0.001083937309932943
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.11624440799902959,
+        "attention_lime_spearman": 0.05517372590682454,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.03612685203552246,
+        "lime": 289.18590021133423
+      },
+      "consensus_features": [
+        "in",
+        "london",
+        "holdings"
+      ]
+    },
+    {
+      "text": "Prudential shares fall 7% on regulatory concerns",
+      "attention": {
+        "importance": {
+          "pr": 0.08165436213263816,
+          "shares": 0.10087639712191883,
+          "fall": 0.15984349105730003,
+          "7": 0.11187746071234951,
+          "%": 0.11579128153232009,
+          "on": 0.1488151231449973,
+          "regulatory": 0.1349170204418551,
+          "concerns": 0.14622486385662098
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "fall": 0.5540212917313687,
+          "regulatory": 0.18519467421745867,
+          "on": 0.1835221116450434,
+          "shares": 0.1823584990135013,
+          "%": 0.16505365608013017,
+          "concerns": 0.16426911155980772,
+          "7": 0.08988447615102164,
+          "prudential": 0.07709473270949815
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.5730014392188765,
+        "attention_lime_spearman": 0.7833333333333333,
+        "top5_overlap": 0.8
+      },
+      "timings": {
+        "attention": 0.10971879959106445,
+        "lime": 39.66734719276428
+      },
+      "consensus_features": [
+        "%",
+        "fall",
+        "regulatory",
+        "on"
+      ]
+    },
+    {
+      "text": "BT Group beats expectations with 5% revenue growth",
+      "attention": {
+        "importance": {
+          "bt": 0.15317145533112225,
+          "group": 0.10697029870488094,
+          "beats": 0.08179522197872947,
+          "expectations": 0.11031715215640106,
+          "with": 0.09292712613119077,
+          "5": 0.08214969481964346,
+          "%": 0.0941295802336814,
+          "revenue": 0.1014685662608523,
+          "growth": 0.17707090438349843
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "beats": 0.4936975368370229,
+          "with": 0.2179057864716479,
+          "%": 0.16511103621275347,
+          "revenue": 0.14504756990717865,
+          "expectations": 0.12620782082079485,
+          "growth": 0.11478495116675282,
+          "group": 0.10853932625077828,
+          "5": 0.0864124781853185,
+          "bt": 0.08610385750528804
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.4341249111307759,
+        "attention_lime_spearman": -0.5499999999999999,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.03363513946533203,
+        "lime": 38.85383129119873
+      },
+      "consensus_features": [
+        "expectations",
+        "revenue"
+      ]
+    },
+    {
+      "text": "UK unemployment rises to 4.3% sparking economic concerns",
+      "attention": {
+        "importance": {
+          "uk": 0.0945820498970718,
+          "unemployment": 0.06507007184218709,
+          "rises": 0.08440758965071794,
+          "to": 0.08353804444894514,
+          "4": 0.06874324571434444,
+          ".": 0.05528712982805089,
+          "3": 0.07261048990952232,
+          "%": 0.07726298281349676,
+          "spark": 0.10554386502419982,
+          "economic": 0.12645705970260643,
+          "concerns": 0.1664974711688575
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "unemployment": 0.3252465901004199,
+          "concerns": 0.29604393662827766,
+          "economic": 0.23134992649455954,
+          "uk": 0.1424898025258949,
+          ".": 0.13590382264890968,
+          "sparking": 0.11241560970210665,
+          "to": 0.09825339155308607,
+          "rises": 0.025106654186275036,
+          "3": 0.0208091334181074,
+          "4": 0.013407286804440503
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.3278684199493179,
+        "attention_lime_spearman": 0.09106844088398502,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.03387594223022461,
+        "lime": 48.58933115005493
+      },
+      "consensus_features": [
+        "economic",
+        "uk",
+        "concerns"
+      ]
+    },
+    {
+      "text": "GlaxoSmithKline announces major restructuring cutting 800 UK jobs",
+      "attention": {
+        "importance": {
+          "g": 0.1003740822180621,
+          "announces": 0.1321240830486023,
+          "major": 0.12147980987010187,
+          "restructuring": 0.1285619414411792,
+          "cutting": 0.12709177781166248,
+          "800": 0.08795184653353491,
+          "uk": 0.12888072106728415,
+          "jobs": 0.17353573800957303
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "cutting": 0.5129161940278613,
+          "jobs": 0.250059976659888,
+          "restructuring": 0.20898627853649748,
+          "announces": 0.17583790874164956,
+          "800": 0.1756222167158948,
+          "major": 0.13412226315774506,
+          "uk": 0.1298857190884552,
+          "glaxosmithkline": 0.04544514182632492
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.45876074671703554,
+        "attention_lime_spearman": 0.5666666666666667,
+        "top5_overlap": 0.8
+      },
+      "timings": {
+        "attention": 0.03523087501525879,
+        "lime": 54.831265926361084
+      },
+      "consensus_features": [
+        "jobs",
+        "cutting",
+        "restructuring",
+        "announces"
+      ]
+    },
+    {
+      "text": "Aviva insurance profits rise 9% on premium increases",
+      "attention": {
+        "importance": {
+          "aviv": 0.09852388053887222,
+          "insurance": 0.11301334194969473,
+          "profits": 0.09099951952454378,
+          "rise": 0.10051141974808624,
+          "9": 0.08722576510664869,
+          "%": 0.08878546011992959,
+          "on": 0.10404016567920239,
+          "premium": 0.12838181699165377,
+          "increases": 0.18851863034136856
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "rise": 0.5391707886285747,
+          "%": 0.22095812232904202,
+          "profits": 0.17441738339198803,
+          "on": 0.14200905027649663,
+          "9": 0.12124176965683092,
+          "aviva": 0.10173018832915826,
+          "premium": 0.10060758327009442,
+          "increases": 0.08359430238011512,
+          "insurance": 0.07903043744180531
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.059540942301204415,
+        "attention_lime_spearman": -0.3696969696969697,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.04196310043334961,
+        "lime": 48.76399803161621
+      },
+      "consensus_features": [
+        "on",
+        "rise"
+      ]
+    },
+    {
+      "text": "FTSE 250 reaches all-time high on positive earnings",
+      "attention": {
+        "importance": {
+          "ft": 0.10341356371555573,
+          "250": 0.1062290692608509,
+          "reaches": 0.07993217729758607,
+          "all": 0.08346226294578804,
+          "-": 0.07575676626920282,
+          "time": 0.07079862652473169,
+          "high": 0.07491668845951661,
+          "on": 0.08573067892715454,
+          "positive": 0.12858337402981704,
+          "earnings": 0.19117679256979653
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "high": 0.29122424015538456,
+          "reaches": 0.22513341937799133,
+          "positive": 0.19558367460178114,
+          "-": 0.18327268275993847,
+          "on": 0.1616468189377507,
+          "earnings": 0.1382213289623489,
+          "all": 0.08404337814633811,
+          "ftse": 0.0672580622297813,
+          "time": 0.0513267313280396,
+          "250": 0.01744228715815437
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.07014151797052678,
+        "attention_lime_spearman": -0.09090909090909091,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.0410919189453125,
+        "lime": 54.293721199035645
+      },
+      "consensus_features": [
+        "on",
+        "positive"
+      ]
+    },
+    {
+      "text": "Unilever maintains profit guidance despite cost pressures",
+      "attention": {
+        "importance": {
+          "un": 0.11594810667826026,
+          "maintains": 0.10550714411448917,
+          "profit": 0.11621080910892638,
+          "guidance": 0.11906540034412877,
+          "despite": 0.14965880647784777,
+          "cost": 0.13789603545531048,
+          "pressures": 0.2557136978210371
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "despite": 0.5530778580147446,
+          "profit": 0.23761309908382985,
+          "pressures": 0.17494216122558312,
+          "maintains": 0.1639055999183992,
+          "cost": 0.15194718903424698,
+          "unilever": 0.06364157456338576,
+          "guidance": 0.012827808370941655
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.29280018094168975,
+        "attention_lime_spearman": 0.4761904761904762,
+        "top5_overlap": 0.8
+      },
+      "timings": {
+        "attention": 0.060209035873413086,
+        "lime": 43.8536012172699
+      },
+      "consensus_features": [
+        "cost",
+        "despite",
+        "profit",
+        "pressures"
+      ]
+    },
+    {
+      "text": "Royal Mail losses deepen to \u00a3350m amid strike action",
+      "attention": {
+        "importance": {
+          "royal": 0.09308834286609098,
+          "mail": 0.11465327358109488,
+          "losses": 0.1379886595245138,
+          "deep": 0.09209277200968727,
+          "to": 0.11893719812844389,
+          "\u00a33": 0.0902612040460276,
+          "amid": 0.12153484935512808,
+          "strike": 0.09772875209214263,
+          "action": 0.13371494839687084
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "strike": 0.3982915344511579,
+          "losses": 0.3111193410133757,
+          "action": 0.18738572938032202,
+          "amid": 0.17302206274423113,
+          "mail": 0.12052279154318922,
+          "royal": 0.09102760986196173,
+          "350m": 0.07446169334264922,
+          "\u00a3": 0.06654416612585651,
+          "deepen": 0.033951503646160563,
+          "to": 0.03358136994165097
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.41691153312416707,
+        "attention_lime_spearman": 0.6031830462090614,
+        "top5_overlap": 0.8
+      },
+      "timings": {
+        "attention": 0.03963899612426758,
+        "lime": 51.62628412246704
+      },
+      "consensus_features": [
+        "amid",
+        "action",
+        "mail",
+        "losses"
+      ]
+    },
+    {
+      "text": "BAE Systems wins \u00a34.2bn UK defence contract",
+      "attention": {
+        "importance": {
+          "bae": 0.11632801189016921,
+          "systems": 0.11189779542931563,
+          "wins": 0.10875654556092178,
+          "\u00a3": 0.09898157077266642,
+          ".": 0.05759355479795117,
+          "2": 0.09264772534904328,
+          "uk": 0.12000076700997579,
+          "defence": 0.11170269167235602,
+          "contract": 0.1820913375176008
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "wins": 0.5996585931701852,
+          "2bn": 0.1546366321844334,
+          "contract": 0.13154871270155102,
+          ".": 0.09383650927844497,
+          "uk": 0.08121830682721919,
+          "4": 0.06033453085381255,
+          "\u00a3": 0.053937983093991636,
+          "defence": 0.051167894104541645,
+          "bae": 0.04427963868438803,
+          "systems": 0.04050697298769923
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.06630217605646352,
+        "attention_lime_spearman": -0.11845133237033335,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.0350041389465332,
+        "lime": 45.498600244522095
+      },
+      "consensus_features": [
+        "contract",
+        "uk"
+      ]
+    },
+    {
+      "text": "Metro Bank shares collapse 30% on capital concerns",
+      "attention": {
+        "importance": {
+          "metro": 0.12965553753674375,
+          "bank": 0.10133599779786011,
+          "shares": 0.0907588895466443,
+          "collapse": 0.12260712417321006,
+          "30": 0.08340687597059895,
+          "%": 0.09785455362431082,
+          "on": 0.11164863136049683,
+          "capital": 0.11782863398650453,
+          "concerns": 0.1449037560036308
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "collapse": 0.4577391733644509,
+          "on": 0.2667432190907573,
+          "concerns": 0.22137673635520935,
+          "capital": 0.15746397643734872,
+          "bank": 0.1253062369552028,
+          "30": 0.0692942671750223,
+          "%": 0.045098806087924624,
+          "metro": 0.04462691941286793,
+          "shares": 0.016111049720068056
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.478762839573879,
+        "attention_lime_spearman": 0.4666666666666666,
+        "top5_overlap": 0.8
+      },
+      "timings": {
+        "attention": 0.031758785247802734,
+        "lime": 39.48280692100525
+      },
+      "consensus_features": [
+        "concerns",
+        "on",
+        "collapse",
+        "capital"
+      ]
+    },
+    {
+      "text": "Legal & General profits increase 11% on asset management growth",
+      "attention": {
+        "importance": {
+          "legal": 0.0964856538928223,
+          "&": 0.10043850371323841,
+          "general": 0.07584419708572807,
+          "profits": 0.08096530071850826,
+          "increase": 0.0933879162630516,
+          "11": 0.07328907249146664,
+          "%": 0.08004634749511898,
+          "on": 0.1010878474297263,
+          "asset": 0.08059711429648803,
+          "management": 0.07105500173901151,
+          "growth": 0.14680304487483992
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "increase": 0.6710642487125629,
+          "profits": 0.18676973904775357,
+          "%": 0.15225711011088772,
+          "11": 0.08446831548119844,
+          "&": 0.08272264892216925,
+          "on": 0.079091586795143,
+          "growth": 0.04616237367128191,
+          "general": 0.04189773245004027,
+          "asset": 0.030525775851121265,
+          "management": 0.028151983293456535
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.016489454613183102,
+        "attention_lime_spearman": 0.07272727272727274,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.036576032638549805,
+        "lime": 45.38442587852478
+      },
+      "consensus_features": [
+        "&",
+        "increase"
+      ]
+    },
+    {
+      "text": "UK GDP growth revised down to 0.1% for Q2",
+      "attention": {
+        "importance": {
+          "uk": 0.08196213855221461,
+          "gdp": 0.07399503859615582,
+          "growth": 0.07346134047419892,
+          "revised": 0.10213459041175778,
+          "down": 0.10244868080987393,
+          "to": 0.09549150670026876,
+          "0": 0.08532336204814125,
+          ".": 0.05683613353883755,
+          "1": 0.07058443556654447,
+          "%": 0.08629013181063049,
+          "for": 0.09407126026288415,
+          "q": 0.07740138122849219
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "down": 0.5255382388913243,
+          "revised": 0.12820187949874773,
+          ".": 0.11111871720416033,
+          "0": 0.08955551663440951,
+          "%": 0.08015505469674512,
+          "uk": 0.07502188516930595,
+          "gdp": 0.07423301220137461,
+          "q2": 0.0609738331136714,
+          "for": 0.04299086046520377,
+          "1": 0.04225280073167432
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.2734022774270373,
+        "attention_lime_spearman": 0.33149677206589795,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.0351407527923584,
+        "lime": 50.357728004455566
+      },
+      "consensus_features": [
+        "%",
+        "revised",
+        "down"
+      ]
+    },
+    {
+      "text": "Diageo reports strong whisky sales driving 8% profit increase",
+      "attention": {
+        "importance": {
+          "dia": 0.09973471292500273,
+          "reports": 0.07743730485494729,
+          "strong": 0.08665215304861568,
+          "whisky": 0.11415203690217264,
+          "sales": 0.08580735451481869,
+          "driving": 0.08994796230670599,
+          "8": 0.0820426538693954,
+          "%": 0.07749982857031486,
+          "profit": 0.08513777396386005,
+          "increase": 0.20158821904416685
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "strong": 0.5197822264713332,
+          "reports": 0.206143317846223,
+          "sales": 0.17304596470491387,
+          "%": 0.14077642921834393,
+          "driving": 0.12402257335190149,
+          "profit": 0.09387516159145816,
+          "increase": 0.07756319033637878,
+          "8": 0.05919869841811672,
+          "diageo": 0.037649615739881466,
+          "whisky": 0.03275576037952587
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.04553338236285257,
+        "attention_lime_spearman": -0.29090909090909095,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.03808474540710449,
+        "lime": 48.21137309074402
+      },
+      "consensus_features": [
+        "driving",
+        "strong"
+      ]
+    },
+    {
+      "text": "Nationwide Building Society announces mortgage rate cuts",
+      "attention": {
+        "importance": {
+          "nationwide": 0.1532509859271625,
+          "building": 0.11117756113646969,
+          "society": 0.13312385834976462,
+          "announces": 0.13980735700441962,
+          "mortgage": 0.16074569017489782,
+          "rate": 0.1385045766439729,
+          "cuts": 0.1633899707633127
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "cuts": 0.3045223237688842,
+          "rate": 0.14244538824740036,
+          "building": 0.1304316320790513,
+          "society": 0.12682267779691822,
+          "mortgage": 0.12588718776841798,
+          "nationwide": 0.1006618574865092,
+          "announces": 0.1004160095009527
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.4212136759280745,
+        "attention_lime_spearman": 0.0,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.028740882873535156,
+        "lime": 25.542409896850586
+      },
+      "consensus_features": [
+        "cuts",
+        "mortgage",
+        "rate"
+      ]
+    },
+    {
+      "text": "British Land property values fall 5% on office sector weakness",
+      "attention": {
+        "importance": {
+          "british": 0.09644577097690694,
+          "land": 0.07648340984965567,
+          "property": 0.07861737716689897,
+          "values": 0.08564809889778557,
+          "fall": 0.09805992335433993,
+          "5": 0.07613890655355847,
+          "%": 0.08584406313102791,
+          "on": 0.10005123763413606,
+          "office": 0.09951438043400652,
+          "sector": 0.08726739377637045,
+          "weakness": 0.11592943822531333
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "fall": 0.7618346280836846,
+          "%": 0.12786242830553288,
+          "values": 0.1261563439879788,
+          "5": 0.09143579848410441,
+          "on": 0.06893882959846667,
+          "property": 0.057187350797620065,
+          "weakness": 0.0498563041415371,
+          "sector": 0.04608680604473162,
+          "office": 0.03409669267301088,
+          "british": 0.026103836482246363
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.1605676114014107,
+        "attention_lime_spearman": -0.03636363636363637,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.026051044464111328,
+        "lime": 33.03471899032593
+      },
+      "consensus_features": [
+        "fall",
+        "on"
+      ]
+    },
+    {
+      "text": "Reckitt shares tumble 15% after profit warning",
+      "attention": {
+        "importance": {
+          "rec": 0.10140654706967735,
+          "shares": 0.11592724137103964,
+          "tumble": 0.13078156283942516,
+          "15": 0.10394645893486633,
+          "%": 0.10911689041721635,
+          "after": 0.11202221537243308,
+          "profit": 0.1286545493457713,
+          "warning": 0.19814453464957085
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "tumble": 0.664861281205277,
+          "shares": 0.2189718983562267,
+          "after": 0.11773407797511441,
+          "%": 0.0945362229088233,
+          "reckitt": 0.09212080391216439,
+          "15": 0.08613451657487152,
+          "warning": 0.08319328492274354,
+          "profit": 0.05749375239690953
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.1411465514212023,
+        "attention_lime_spearman": 0.2333333333333333,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.026230812072753906,
+        "lime": 29.726346015930176
+      },
+      "consensus_features": [
+        "after",
+        "tumble",
+        "shares"
+      ]
+    },
+    {
+      "text": "Pearson education profits recover with 6% growth",
+      "attention": {
+        "importance": {
+          "pearson": 0.1264856240531927,
+          "education": 0.12561000161495217,
+          "profits": 0.11606551548004657,
+          "recover": 0.12370875764047932,
+          "with": 0.13158758934100487,
+          "6": 0.08014929345657762,
+          "%": 0.1068603316401986,
+          "growth": 0.18953288677354835
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "recover": 0.4827283665960732,
+          "with": 0.29501873022931163,
+          "profits": 0.1880865846541346,
+          "%": 0.1793411575135831,
+          "growth": 0.10446118170745675,
+          "6": 0.09856151285833918,
+          "education": 0.06676323776874106,
+          "pearson": 0.04712262397859868
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.037769726728640665,
+        "attention_lime_spearman": -0.04761904761904763,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.030480146408081055,
+        "lime": 26.65756392478943
+      },
+      "consensus_features": [
+        "growth",
+        "with",
+        "recover"
+      ]
+    },
+    {
+      "text": "UK manufacturing PMI falls to 45.3 signalling contraction",
+      "attention": {
+        "importance": {
+          "uk": 0.10626921212548085,
+          "manufacturing": 0.08685053841833644,
+          "pm": 0.0899005029994138,
+          "falls": 0.08810748498622635,
+          "to": 0.09926205238592381,
+          "45": 0.08421560327175362,
+          ".": 0.08944671349453899,
+          "3": 0.08320020931178884,
+          "signalling": 0.1243728687660208,
+          "contraction": 0.14837481424051652
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "falls": 0.7359417930119562,
+          "to": 0.11595163759139594,
+          ".": 0.10270661312931187,
+          "manufacturing": 0.09852820482342652,
+          "pmi": 0.09570811437748747,
+          "uk": 0.07430630900422763,
+          "45": 0.05693585836038222,
+          "contraction": 0.029752856189171575,
+          "signalling": 0.026081467809759423,
+          "3": 0.01135326512251719
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.0943728993713837,
+        "attention_lime_spearman": -0.1272727272727273,
+        "top5_overlap": 0.2
+      },
+      "timings": {
+        "attention": 0.029033184051513672,
+        "lime": 32.27755403518677
+      },
+      "consensus_features": [
+        "to"
+      ]
+    },
+    {
+      "text": "Centrica British Gas profits triple amid energy crisis",
+      "attention": {
+        "importance": {
+          "cent": 0.1083067078384881,
+          "british": 0.12083863597789786,
+          "gas": 0.12639864889961247,
+          "profits": 0.1259816803511041,
+          "triple": 0.12520445659702814,
+          "amid": 0.13005870162101477,
+          "energy": 0.1207898840878199,
+          "crisis": 0.1424212846270346
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "triple": 0.21733089928698593,
+          "profits": 0.19524268212072646,
+          "amid": 0.1693272374540771,
+          "crisis": 0.11387654474915887,
+          "centrica": 0.11372648159982836,
+          "energy": 0.08811622960363195,
+          "gas": 0.08095251206070134,
+          "british": 0.012838048730623598
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.09048343532642414,
+        "attention_lime_spearman": 0.43333333333333335,
+        "top5_overlap": 0.8
+      },
+      "timings": {
+        "attention": 0.028814077377319336,
+        "lime": 28.13687300682068
+      },
+      "consensus_features": [
+        "crisis",
+        "amid",
+        "triple",
+        "profits"
+      ]
+    },
+    {
+      "text": "Marks & Spencer turnaround continues with 7% sales growth",
+      "attention": {
+        "importance": {
+          "marks": 0.07565732308308395,
+          "&": 0.09613595643247287,
+          "spencer": 0.10837357884885339,
+          "turn": 0.09139657019201457,
+          "continues": 0.08155007725867155,
+          "with": 0.08098340961345542,
+          "7": 0.0944444574077293,
+          "%": 0.09347313266403813,
+          "sales": 0.1023604083803785,
+          "growth": 0.17562508611930236
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "with": 0.2704424385067991,
+          "%": 0.24231266300319096,
+          "turnaround": 0.2359513902688444,
+          "sales": 0.18750132671997477,
+          "continues": 0.1872550385884715,
+          "growth": 0.13954353698298275,
+          "7": 0.10754490524502096,
+          "&": 0.09240994412037876,
+          "spencer": 0.0508510278701242,
+          "marks": 0.022100370304376574
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.26369779129650456,
+        "attention_lime_spearman": -0.20000000000000004,
+        "top5_overlap": 0.2
+      },
+      "timings": {
+        "attention": 0.0288541316986084,
+        "lime": 33.1792848110199
+      },
+      "consensus_features": [
+        "sales"
+      ]
+    },
+    {
+      "text": "Burberry luxury sales disappoint causing 12% share price drop",
+      "attention": {
+        "importance": {
+          "bu": 0.05893123992890337,
+          "luxury": 0.08097965285811622,
+          "sales": 0.08668427058356129,
+          "di": 0.07894744083009153,
+          "causing": 0.1303236601312152,
+          "12": 0.07892463514498707,
+          "%": 0.11911955517467115,
+          "share": 0.11238284022927884,
+          "price": 0.10864704523190855,
+          "drop": 0.14505965988726674
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "disappoint": 0.36976070366766356,
+          "sales": 0.2107874045761715,
+          "price": 0.20304495234047917,
+          "drop": 0.18977633310632158,
+          "causing": 0.17630665521513758,
+          "%": 0.16049486889281347,
+          "share": 0.08309836114588329,
+          "burberry": 0.07317188397666646,
+          "12": 0.060470418626734974,
+          "luxury": 0.035965467184907014
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.05945168278357665,
+        "attention_lime_spearman": 0.29122807017543867,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.029813051223754883,
+        "lime": 38.73471808433533
+      },
+      "consensus_features": [
+        "causing",
+        "price",
+        "drop"
+      ]
+    },
+    {
+      "text": "Rio Tinto maintains dividend despite iron ore price weakness",
+      "attention": {
+        "importance": {
+          "rio": 0.12906483509552277,
+          "tin": 0.11524015672079425,
+          "maintains": 0.0856226106004162,
+          "divide": 0.08666448899974022,
+          "despite": 0.08713971298185283,
+          "iron": 0.11585072546429076,
+          "ore": 0.10998942205231521,
+          "price": 0.09148624422933538,
+          "weakness": 0.1789418038557324
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "despite": 0.2771103420655523,
+          "weakness": 0.1459120853490756,
+          "price": 0.1289046931096712,
+          "iron": 0.1286209474475916,
+          "ore": 0.08760362137691709,
+          "maintains": 0.08630555737507671,
+          "tinto": 0.06274767434212383,
+          "rio": 0.035879870096574513,
+          "dividend": 0.03384831967115169
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.21198967269325097,
+        "attention_lime_spearman": 0.29223744292237447,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.027374267578125,
+        "lime": 33.09713292121887
+      },
+      "consensus_features": [
+        "weakness",
+        "ore",
+        "iron"
+      ]
+    },
+    {
+      "text": "UK services sector shows resilience with steady growth",
+      "attention": {
+        "importance": {
+          "uk": 0.12883234619140746,
+          "services": 0.11675658015251009,
+          "sector": 0.09577153504761232,
+          "shows": 0.11496004867034759,
+          "res": 0.08978028195575811,
+          "with": 0.11947680122744711,
+          "steady": 0.12043192987029616,
+          "growth": 0.21399047688462122
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "resilience": 0.3618759317551244,
+          "steady": 0.21811491855006046,
+          "shows": 0.21722976296518398,
+          "with": 0.18174216131348273,
+          "growth": 0.15722884839406032,
+          "sector": 0.10547076752707933,
+          "services": 0.08551906828969744,
+          "uk": 0.08004708044850967
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.4193926515363766,
+        "attention_lime_spearman": -0.09999999999999999,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.029954195022583008,
+        "lime": 30.338675260543823
+      },
+      "consensus_features": [
+        "growth",
+        "with",
+        "steady"
+      ]
+    },
+    {
+      "text": "Whitbread Premier Inn expansion drives profit increase",
+      "attention": {
+        "importance": {
+          "w": 0.12533807462271213,
+          "premier": 0.11431787438383947,
+          "inn": 0.12798923946445148,
+          "expansion": 0.14884905463562215,
+          "drives": 0.14350795551316262,
+          "profit": 0.1498373367513918,
+          "increase": 0.19016046462882022
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "profit": 0.49771699176491374,
+          "drives": 0.3034498193460846,
+          "increase": 0.22678328558623573,
+          "expansion": 0.20174554994441096,
+          "inn": 0.10504546775976495,
+          "premier": 0.08586513648043703,
+          "whitbread": 0.004572367097136744
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.5596459503960353,
+        "attention_lime_spearman": 0.8095238095238096,
+        "top5_overlap": 1.0
+      },
+      "timings": {
+        "attention": 0.02842116355895996,
+        "lime": 32.11404895782471
+      },
+      "consensus_features": [
+        "increase",
+        "inn",
+        "expansion",
+        "profit",
+        "drives"
+      ]
+    },
+    {
+      "text": "Persimmon homes reports 20% decline in new house sales",
+      "attention": {
+        "importance": {
+          "per": 0.08612909897375388,
+          "homes": 0.11142575866740681,
+          "reports": 0.08472349874386015,
+          "20": 0.09146437010594814,
+          "%": 0.09661411139329232,
+          "decline": 0.10671862049144393,
+          "in": 0.08872039590632542,
+          "new": 0.08941952070476517,
+          "house": 0.10775112916587186,
+          "sales": 0.13703349584733224
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "decline": 0.7378009363431979,
+          "in": 0.1918944296882498,
+          "%": 0.11918475514385522,
+          "reports": 0.10503820069691762,
+          "homes": 0.061298386903387486,
+          "sales": 0.0541315224784329,
+          "new": 0.04488212968308385,
+          "20": 0.034295058790553556,
+          "persimmon": 0.02300330147436492,
+          "house": 0.014858192695315619
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.18466520822134136,
+        "attention_lime_spearman": 0.18181818181818182,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.0321650505065918,
+        "lime": 38.58616518974304
+      },
+      "consensus_features": [
+        "decline",
+        "%",
+        "homes"
+      ]
+    },
+    {
+      "text": "Admiral insurance premiums rise offsetting claims inflation",
+      "attention": {
+        "importance": {
+          "admiral": 0.1770806539317239,
+          "insurance": 0.11323445999287879,
+          "premium": 0.10972825620174281,
+          "rise": 0.13248717312650163,
+          "offset": 0.11823236151442172,
+          "claims": 0.12400892987444702,
+          "inflation": 0.22522816535828416
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "rise": 0.4222536336482093,
+          "offsetting": 0.41862385158363036,
+          "premiums": 0.2597514263137256,
+          "admiral": 0.058286544996013503,
+          "claims": 0.05529949569426201,
+          "inflation": 0.042880881799017605,
+          "insurance": 0.04051037082076053
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.5564290092421265,
+        "attention_lime_spearman": -0.02521008403361345,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.02880692481994629,
+        "lime": 31.619685888290405
+      },
+      "consensus_features": [
+        "claims",
+        "rise",
+        "admiral"
+      ]
+    },
+    {
+      "text": "London house prices fall 2.1% on mortgage rate concerns",
+      "attention": {
+        "importance": {
+          "london": 0.09488068151399139,
+          "house": 0.08133723773687872,
+          "prices": 0.10391019802022755,
+          "fall": 0.08379328264655052,
+          "2": 0.06616094697983478,
+          ".": 0.049943686452503286,
+          "1": 0.07109010172289668,
+          "%": 0.08012587866296221,
+          "on": 0.08037998013290983,
+          "mortgage": 0.09135526762585446,
+          "rate": 0.09272831109626238,
+          "concerns": 0.1042944274091282
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "fall": 0.6227398617216527,
+          "prices": 0.14528634007638724,
+          ".": 0.1331643748151509,
+          "on": 0.08864475698798634,
+          "%": 0.08469341638873928,
+          "2": 0.08410708989812063,
+          "rate": 0.07476966434040765,
+          "concerns": 0.07303763773596382,
+          "mortgage": 0.0673899719043813,
+          "house": 0.06006369209517688
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.017358708205335995,
+        "attention_lime_spearman": -0.1225921319592106,
+        "top5_overlap": 0.2
+      },
+      "timings": {
+        "attention": 0.03773689270019531,
+        "lime": 39.43034482002258
+      },
+      "consensus_features": [
+        "prices"
+      ]
+    },
+    {
+      "text": "Sage Group software sales accelerate with cloud transition",
+      "attention": {
+        "importance": {
+          "sage": 0.12501409471147168,
+          "group": 0.12161709215290603,
+          "software": 0.12415609476880848,
+          "sales": 0.09618743855289835,
+          "accelerate": 0.12234263879045161,
+          "with": 0.12423353459756833,
+          "cloud": 0.13235490444119097,
+          "transition": 0.15409420198470467
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "accelerate": 0.49759823186884145,
+          "sales": 0.3631730966852234,
+          "with": 0.20725770183392087,
+          "software": 0.09539382890972618,
+          "transition": 0.08420539502567383,
+          "group": 0.07221832798463429,
+          "sage": 0.06413963990499989,
+          "cloud": 0.030395143779958243
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.5143211323619811,
+        "attention_lime_spearman": -0.5714285714285715,
+        "top5_overlap": 0.6
+      },
+      "timings": {
+        "attention": 0.03261113166809082,
+        "lime": 30.342740058898926
+      },
+      "consensus_features": [
+        "software",
+        "transition",
+        "with"
+      ]
+    },
+    {
+      "text": "UK retail sales unexpectedly rise 0.3% in October",
+      "attention": {
+        "importance": {
+          "uk": 0.09974323456201878,
+          "retail": 0.0931820072626658,
+          "sales": 0.09070843110579825,
+          "unexpectedly": 0.10239162875935438,
+          "rise": 0.09156923230487032,
+          "0": 0.07519427049860225,
+          ".": 0.06325121017602574,
+          "3": 0.08190413347648558,
+          "%": 0.08343995155165833,
+          "in": 0.07977699770209536,
+          "october": 0.13883890260042525
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "rise": 0.6122189888095019,
+          "%": 0.16570526754321968,
+          "0": 0.06943724346443655,
+          "uk": 0.051114913196974275,
+          "3": 0.04757446215545805,
+          "unexpectedly": 0.04679629052638704,
+          "in": 0.040068979908527064,
+          "october": 0.024007156462593694,
+          "sales": 0.023859034971258058,
+          ".": 0.01224387905527823
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": -0.02935401682826482,
+        "attention_lime_spearman": -0.03636363636363637,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.03068375587463379,
+        "lime": 36.98287892341614
+      },
+      "consensus_features": [
+        "uk",
+        "rise"
+      ]
+    },
+    {
+      "text": "British American Tobacco revenues flat amid vaping shift",
+      "attention": {
+        "importance": {
+          "british": 0.11682850516441357,
+          "american": 0.10973997568923863,
+          "tobacco": 0.1390056447312436,
+          "revenues": 0.1358049789105111,
+          "flat": 0.12775199515251467,
+          "amid": 0.13412719689707356,
+          "va": 0.07052873731098444,
+          "shift": 0.16621296614402048
+        }
+      },
+      "lime": {
+        "prediction": "negative",
+        "importance": {
+          "revenues": 0.3646816170489948,
+          "flat": 0.3261246803893242,
+          "amid": 0.3022761961558875,
+          "shift": 0.19799747638722653,
+          "tobacco": 0.19165494121314217,
+          "vaping": 0.12542063736873743,
+          "american": 0.10289597227582206,
+          "british": 0.09534432453714368
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.5047189307281317,
+        "attention_lime_spearman": 0.6166666666666666,
+        "top5_overlap": 1.0
+      },
+      "timings": {
+        "attention": 0.03182387351989746,
+        "lime": 31.956969022750854
+      },
+      "consensus_features": [
+        "flat",
+        "amid",
+        "tobacco",
+        "shift",
+        "revenues"
+      ]
+    },
+    {
+      "text": "Compass Group catering profits recover to pre-pandemic levels",
+      "attention": {
+        "importance": {
+          "compass": 0.1086152859386081,
+          "group": 0.1073351305613348,
+          "catering": 0.13125482371363428,
+          "profits": 0.10522444128488198,
+          "recover": 0.10183930006246807,
+          "to": 0.09863872459704388,
+          "pre": 0.06364173509005547,
+          "-": 0.07868503766571977,
+          "pan": 0.07065761884046741,
+          "levels": 0.1341079022457862
+        }
+      },
+      "lime": {
+        "prediction": "positive",
+        "importance": {
+          "recover": 0.4545949723850348,
+          "to": 0.23746606400195716,
+          "profits": 0.23021289903090167,
+          "levels": 0.1725558590271439,
+          "pre": 0.12458378405030911,
+          "-": 0.08180450119158468,
+          "catering": 0.03543712353657055,
+          "pandemic": 0.026263804972029587,
+          "group": 0.02050516210851769,
+          "compass": 0.018336924583633254
+        }
+      },
+      "comparisons": {
+        "attention_lime_correlation": 0.24773239799798794,
+        "attention_lime_spearman": 0.07272727272727274,
+        "top5_overlap": 0.4
+      },
+      "timings": {
+        "attention": 0.03201007843017578,
+        "lime": 39.265223026275635
+      },
+      "consensus_features": [
+        "levels",
+        "profits"
+      ]
+    }
+  ]
+}
