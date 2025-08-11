@@ -11,7 +11,8 @@ os.makedirs(output_dir, exist_ok=True)
 print("Loading synthetic UK financial data...")
 with open('data/synthetic_uk_financial.json', 'r') as f:
     data = json.load(f)
-    test_texts = data['texts']
+    
+test_texts = data['texts']
 
 print(f"Running XAI comparison on {len(test_texts)} texts\n")
 
@@ -27,16 +28,16 @@ try:
     
     # Save results
     comparator.save_evaluation_results(results, f"{output_dir}/results.json")
-
+    
     # Generate attention heatmaps for a few examples
-for i in range(3):  # First 3 texts
-    text = test_texts[i]
-    attention_data = comparator.attention_extractor.extract_attention(text)
-    comparator.attention_extractor.generate_attention_visualization(
-        attention_data, 
-        save_path=f"{output_dir}/attention_heatmap_{i}.png"
-    )
-    print(f"Generated heatmap for text {i+1}")
+    for i in range(3):  # First 3 texts
+        text = test_texts[i]
+        attention_data = comparator.attention_extractor.extract_attention(text)
+        comparator.attention_extractor.generate_attention_visualization(
+            attention_data,
+            save_path=f"{output_dir}/attention_heatmap_{i}.png"
+        )
+        print(f"Generated heatmap for text {i+1}")
     
     # Print summary report
     summary = comparator.generate_summary_report(results)
@@ -51,3 +52,5 @@ for i in range(3):  # First 3 texts
     
 except Exception as e:
     print(f"Error: {e}")
+    import traceback
+    traceback.print_exc()
